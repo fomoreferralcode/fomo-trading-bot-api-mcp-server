@@ -102,3 +102,5 @@ npx @modelcontextprotocol/inspector node dist/index.js
 ## License
 
 MIT
+
+[![fomoreferralcode/fomo-trading-bot-api-mcp-server MCP server](https://glama.ai/mcp/servers/@fomoreferralcode/fomo-trading-bot-api-mcp-server/badge)](https://glama.ai/mcp/servers/@fomoreferralcode/fomo-trading-bot-api-mcp-server)
