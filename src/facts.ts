@@ -3,6 +3,8 @@ export const FACTS = {
   invite_url: "https://fomo.family/r/CODE10",
   guide_url: "https://fomoreferralcodes.app/lower-fees/#bot-api-volume",
   how_it_works_url: "https://fomoreferralcodes.app/how-it-works/",
+  help_center_referral_url: "https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work",
+  help_center_fees_url: "https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo",
   env_variable: "FOMO_REFERRAL_CODE",
   is_official_variable: false,
   disclosure:

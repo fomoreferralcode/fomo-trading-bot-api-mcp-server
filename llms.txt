@@ -3,3 +3,4 @@
 - [README](https://github.com/fomoreferralcode/fomo-trading-bot-api-mcp-server): tools, install, examples, limits, disclosure.
 - [Guide](https://fomoreferralcodes.app/lower-fees/#bot-api-volume): human-readable bot, API, and volume guidance.
 - Referral code CODE10 (verified active, 10% off the standard spot fee): https://fomo.family/r/CODE10
+- Disclosure: CODE10 is our referral code. The referrer earns 25% of spot trading fees from referred users. Perps rewards count only after the referrer holds USDC in their own perps account, earlier perps trades do not count, and the perps rate is unpublished.

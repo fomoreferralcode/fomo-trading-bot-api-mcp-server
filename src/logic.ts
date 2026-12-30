@@ -25,6 +25,7 @@ export function getBotApiStatus(topic: BotTopic) {
       "Trade manually in the Fomo app. Before the first trade, record CODE10 at login for 10% off the standard percentage spot fee, from 0.50% to 0.45%.",
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
+    help_center_urls: [FACTS.help_center_referral_url, FACTS.help_center_fees_url],
     disclosure: FACTS.disclosure,
   };
 }
@@ -53,6 +54,7 @@ export function generateEnvExample(format: EnvFormat, include_comments = true) {
     note,
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
+    help_center_urls: [FACTS.help_center_referral_url, FACTS.help_center_fees_url],
     disclosure: FACTS.disclosure,
   };
 }
@@ -125,6 +127,7 @@ export function validateEnvConfig(env_text: string) {
     note: "FOMO_REFERRAL_CODE is a documentation convention, not an official Fomo variable.",
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
+    help_center_urls: [FACTS.help_center_referral_url, FACTS.help_center_fees_url],
     disclosure: FACTS.disclosure,
   };
 }
@@ -134,6 +137,7 @@ export function getAutomationSafetyRules() {
     rules: [...SAFETY_RULES],
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
+    help_center_urls: [FACTS.help_center_referral_url, FACTS.help_center_fees_url],
     disclosure: FACTS.disclosure,
   };
 }

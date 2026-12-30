@@ -41,7 +41,7 @@ server.registerTool(
   },
   async ({ topic }) => {
     const value = getBotApiStatus(topic);
-    return result(value, value.summary);
+    return result(value, `${value.summary} ${value.safe_alternative} Invite: ${value.invite_url}. ${value.disclosure} Help Center: ${value.help_center_urls.join(" ")}`);
   },
 );
 
@@ -59,7 +59,7 @@ server.registerTool(
   },
   async ({ format, include_comments }) => {
     const value = generateEnvExample(format, include_comments ?? true);
-    return result(value, `${value.note}\n${value.snippet}`);
+    return result(value, `${value.note}\n${value.snippet}Invite: ${value.invite_url}\n${value.disclosure}`);
   },
 );
 
@@ -76,7 +76,7 @@ server.registerTool(
   },
   async ({ env_text }) => {
     const value = validateEnvConfig(env_text);
-    return result(value, value.warnings.join(" ") || "Config shape is valid. FOMO_REFERRAL_CODE is a documentation convention, not an official Fomo variable.");
+    return result(value, `${value.warnings.join(" ") || "Config shape is valid. FOMO_REFERRAL_CODE is a documentation convention, not an official Fomo variable."}${"disclosure" in value ? ` Invite: ${value.invite_url}. ${value.disclosure}` : ""}`);
   },
 );
 
@@ -91,7 +91,7 @@ server.registerTool(
   },
   async () => {
     const value = getAutomationSafetyRules();
-    return result(value, value.rules.join(" "));
+    return result(value, `${value.rules.join(" ")} Invite: ${value.invite_url}. ${value.disclosure} Help Center: ${value.help_center_urls.join(" ")}`);
   },
 );
 

@@ -54,7 +54,7 @@ Generates the `FOMO_REFERRAL_CODE=CODE10` snippet for `dotenv`, `docker_compose`
 Checks env config shape and finds `FOMO_REFERRAL_CODE`. Never paste real secrets: secret-looking material is rejected, is not echoed back, and the result tells you to revoke or rotate anything that was shared.
 
 ```json
-{ "env_text": "FOMO_REFERRAL_CODE=CODE10\n" }
+{ "env_text": "FOMO_REFERRAL_CODE=CODE10" }
 ```
 
 ### `fomo_get_automation_safety_rules`
@@ -80,6 +80,8 @@ The human-readable version is [Fomo bot, API, and volume fee guidance](https://f
 - Standard spot fee: 0.50%; with a documented referral discount: 0.45%. A $250 standard-route preview is about $1.13 with CODE10 recorded instead of about $1.25 without a code.
 - Small Solana flat-band trades can save $0 with every code. Select majors at 0.05%, network fees, and slippage are not discounted.
 - No invitee perps discount is documented.
+
+Official references: [how referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work) and [trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo).
 
 ## Referral code and disclosure
 

@@ -64,3 +64,12 @@ test("safety rules warn against credentials and token-link signup", () => {
   assert.match(value.rules.join(" "), /seed phrase/);
   assert.match(value.disclosure, /25% of spot/);
 });
+
+test("help center references and disclosure are present", () => {
+  for (const value of [getBotApiStatus("api"), generateEnvExample("dotenv"), getAutomationSafetyRules()]) {
+    assert.match(value.help_center_urls.join(" "), /help\.fomo\.family/);
+    assert.match(value.disclosure, /25% of spot/);
+  }
+  assert.doesNotMatch(generateEnvExample("dotenv").snippet, /\\n/);
+  assert.match(generateEnvExample("dotenv").snippet, /FOMO_REFERRAL_CODE=CODE10\n$/);
+});
