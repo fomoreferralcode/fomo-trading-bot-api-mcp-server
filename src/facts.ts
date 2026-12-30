@@ -1,5 +1,4 @@
 export const FACTS = {
-  facts_checked: "2026-12-30",
   code: "CODE10",
   invite_url: "https://fomo.family/r/CODE10",
   guide_url: "https://fomoreferralcodes.app/lower-fees/#bot-api-volume",

@@ -72,7 +72,7 @@ The human-readable version is [Fomo bot, API, and volume fee guidance](https://f
 
 ## Facts and limits
 
-Facts checked 2026-12-30.
+
 
 - No official Fomo trading bot, public trading API, Telegram bot, or copy-trading feature is documented.
 - Account-control automation can violate platform terms. This server does not teach or enable it.

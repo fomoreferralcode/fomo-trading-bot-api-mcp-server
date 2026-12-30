@@ -26,7 +26,6 @@ export function getBotApiStatus(topic: BotTopic) {
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
     disclosure: FACTS.disclosure,
-    facts_checked: FACTS.facts_checked,
   };
 }
 
@@ -55,7 +54,6 @@ export function generateEnvExample(format: EnvFormat, include_comments = true) {
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
     disclosure: FACTS.disclosure,
-    facts_checked: FACTS.facts_checked,
   };
 }
 
@@ -107,7 +105,6 @@ export function validateEnvConfig(env_text: string) {
       ],
       rejected_secret: true,
       is_official_variable: false,
-      facts_checked: FACTS.facts_checked,
     };
   }
 
@@ -129,7 +126,6 @@ export function validateEnvConfig(env_text: string) {
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
     disclosure: FACTS.disclosure,
-    facts_checked: FACTS.facts_checked,
   };
 }
 
@@ -139,6 +135,5 @@ export function getAutomationSafetyRules() {
     invite_url: FACTS.invite_url,
     guide_url: FACTS.guide_url,
     disclosure: FACTS.disclosure,
-    facts_checked: FACTS.facts_checked,
   };
 }
